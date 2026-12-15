@@ -12,5 +12,5 @@ _Vintage Ward-Beck M624 Power Supply Module for 600 series_
 
 Vintage Ward-Beck M624 Power Supply Module for 600 series. Recovered tested unit. Recovered tested unit
 
-![M624 - 24V Power Supply - 226985548088 - 01.jpg](<M624 - 24V Power Supply - 226985548088 - 01.jpg>)
-![M624 - 24V Power Supply - 226985548088 - 02.jpg](<M624 - 24V Power Supply - 226985548088 - 02.jpg>)
+![M624 - 24V Power Supply - 226985548088 - 01.jpg](<226985548088 - 01.jpg>)
+![M624 - 24V Power Supply - 226985548088 - 02.jpg](<226985548088 - 02.jpg>)
